@@ -1,7 +1,7 @@
 
 export const ADMIN_IDS = ["8254788387", "7532511826", "7254973826"];
 
-export const SITEMAP_INDEX_URL = "https://www.desitales2.com/sitemap_index.xml";
+export const SITEMAP_INDEX_URL = "https://desitales2.com/sitemap_index.xml";
 
 export const DESITALES_SITEMAPS = [
   "https://www.desitales2.com/post-sitemap.xml",
