@@ -1,0 +1,16 @@
+name = "indianvideos"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+CACHE_TTL_SECONDS = "600"
+ITEMS_PER_PAGE = "24"
+APP_SECRET = "vk-secret-change-this-key-2026"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "indianvideos-db"
+database_id = "754942fc-a9ef-45b8-99c3-4062ab1c7db9"
