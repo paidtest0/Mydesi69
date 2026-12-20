@@ -1,12 +1,12 @@
 
 export const ADMIN_IDS = ["8254788387", "7532511826", "7254973826"];
 
-export const SITEMAP_INDEX_URL = "https://viralkand.watch/sitemap_index.xml";
+export const SITEMAP_INDEX_URL = "https://www.fsiblogmms.com/sitemap_index.xml";
 
 export const VIDEO_SITEMAPS = [
-  "https://www.viralkand.watch/sitemaps/posts/1",
-  "https://www.viralkand.watch/sitemaps/posts/2",
-  "https://www.viralkand.watch/sitemaps/posts/3",
+  "https://www.fsiblogmms.com/porn-video-sitemap.xml",
+  "https://www.fsiblogmms.com/porn-video-sitemap2.xml",
+  "https://www.fsiblogmms.com/porn-video-sitemap3.xml",
 ];
 
 export const TOP_TABS = [
