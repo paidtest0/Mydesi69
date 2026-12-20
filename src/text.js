@@ -1,12 +1,16 @@
 
 export const ADMIN_IDS = ["8254788387", "7532511826", "7254973826"];
 
-export const SITEMAP_INDEX_URL = "https://www.fsiblogmms.com/sitemap_index.xml";
+export const SITEMAP_INDEX_URL = "https://www.desitales2.com/sitemap_index.xml";
 
-export const VIDEO_SITEMAPS = [
-  "https://www.fsiblogmms.com/porn-video-sitemap.xml",
-  "https://www.fsiblogmms.com/porn-video-sitemap2.xml",
-  "https://www.fsiblogmms.com/porn-video-sitemap3.xml",
+export const DESITALES_SITEMAPS = [
+  "https://www.desitales2.com/post-sitemap.xml",
+  "https://www.desitales2.com/post-sitemap2.xml",
+  "https://www.desitales2.com/post-sitemap3.xml",
+  "https://www.desitales2.com/post-sitemap4.xml",
+  "https://www.desitales2.com/post-sitemap5.xml",
+  "https://www.desitales2.com/post-sitemap6.xml",
+  "https://www.desitales2.com/post-sitemap7.xml"
 ];
 
 export const TOP_TABS = [
