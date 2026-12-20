@@ -7,10 +7,6 @@ export const DESITALES_SITEMAPS = [
   "https://www.desitales2.com/post-sitemap.xml",
   "https://www.desitales2.com/post-sitemap2.xml",
   "https://www.desitales2.com/post-sitemap3.xml",
-  "https://www.desitales2.com/post-sitemap4.xml",
-  "https://www.desitales2.com/post-sitemap5.xml",
-  "https://www.desitales2.com/post-sitemap6.xml",
-  "https://www.desitales2.com/post-sitemap7.xml",
 ];
 
 export const TOP_TABS = [
